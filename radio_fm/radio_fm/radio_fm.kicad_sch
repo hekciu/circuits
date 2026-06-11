@@ -1052,6 +1052,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 90.17) (xy 146.05 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "421a3026-e4e3-4179-a9e5-935cb511346d")
+	)
+	(wire
+		(pts
 			(xy 109.22 76.2) (xy 109.22 91.44)
 		)
 		(stroke
@@ -1072,16 +1082,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 92.71) (xy 146.05 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4aea6cfb-d987-4950-9189-3cbe974453cc")
-	)
-	(wire
-		(pts
 			(xy 119.38 106.68) (xy 119.38 109.22)
 		)
 		(stroke
@@ -1092,7 +1092,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 104.14) (xy 146.05 109.22)
+			(xy 146.05 105.41) (xy 146.05 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1162,17 +1162,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 86.36) (xy 146.05 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88f744a9-9196-4f7c-be59-d481a6041c7f")
-	)
-	(wire
-		(pts
-			(xy 146.05 99.06) (xy 146.05 101.6)
+			(xy 146.05 97.79) (xy 146.05 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1202,6 +1192,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 83.82) (xy 146.05 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5e71a76-dc91-441c-8475-874e31e6cd47")
+	)
+	(wire
+		(pts
 			(xy 130.81 76.2) (xy 146.05 76.2)
 		)
 		(stroke
@@ -1212,7 +1212,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 76.2) (xy 146.05 78.74)
+			(xy 146.05 76.2) (xy 146.05 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1281,14 +1281,14 @@
 		(uuid "fe47031c-2fe4-45ab-89ed-1049b2968e88")
 	)
 	(label "5V"
-		(at 138.43 76.2 0)
+		(at 146.05 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "e6a6edd3-aaf6-4b61-8203-6a9a3a269467")
+		(uuid "8dad21a6-d5b9-4488-9e43-2d032669cc2c")
 	)
 	(symbol
 		(lib_id "Transistor_BJT:BF199")
@@ -1318,7 +1318,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_HandSolder"
 			(at 121.92 103.505 0)
 			(effects
 				(font
@@ -1525,7 +1525,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 146.05 88.9 0)
+		(at 146.05 87.63 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1534,7 +1534,7 @@
 		(fields_autoplaced yes)
 		(uuid "2ebd5e85-4a11-402b-ac06-4ff19c54640f")
 		(property "Reference" "R2"
-			(at 148.59 87.6299 0)
+			(at 148.59 86.3599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1543,7 +1543,7 @@
 			)
 		)
 		(property "Value" "1"
-			(at 148.59 90.1699 0)
+			(at 148.59 88.8999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1552,7 +1552,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
-			(at 144.272 88.9 90)
+			(at 144.272 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1561,7 +1561,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 146.05 88.9 0)
+			(at 146.05 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1570,7 +1570,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 146.05 88.9 0)
+			(at 146.05 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1621,7 +1621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_HandSolder"
 			(at 133.35 94.615 0)
 			(effects
 				(font
@@ -1956,7 +1956,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 151.13 101.6 0)
+		(at 151.13 102.87 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1965,7 +1965,7 @@
 		(fields_autoplaced yes)
 		(uuid "916752ec-60e7-497a-bae1-173f28bdb871")
 		(property "Reference" "J3"
-			(at 152.4 101.5999 0)
+			(at 152.4 102.8699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1974,7 +1974,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 152.4 104.1399 0)
+			(at 152.4 105.4099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1983,7 +1983,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 151.13 101.6 0)
+			(at 151.13 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1992,7 +1992,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 151.13 101.6 0)
+			(at 151.13 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2001,7 +2001,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 151.13 101.6 0)
+			(at 151.13 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2026,7 +2026,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 146.05 82.55 0)
+		(at 146.05 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2035,7 +2035,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4b643fd-d044-4639-b823-896a11392e1a")
 		(property "Reference" "R1"
-			(at 148.59 81.2799 0)
+			(at 148.59 80.0099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2044,7 +2044,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 148.59 83.8199 0)
+			(at 148.59 82.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2053,7 +2053,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
-			(at 144.272 82.55 90)
+			(at 144.272 81.28 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2062,7 +2062,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 146.05 82.55 0)
+			(at 146.05 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2071,7 +2071,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 146.05 82.55 0)
+			(at 146.05 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2096,7 +2096,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 146.05 95.25 0)
+		(at 146.05 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2105,7 +2105,7 @@
 		(fields_autoplaced yes)
 		(uuid "cf63dd4f-79c4-48ba-a32d-5c5be48fa846")
 		(property "Reference" "R3"
-			(at 148.59 93.9799 0)
+			(at 148.59 92.7099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2114,7 +2114,7 @@
 			)
 		)
 		(property "Value" "1"
-			(at 148.59 96.5199 0)
+			(at 148.59 95.2499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2123,7 +2123,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
-			(at 144.272 95.25 90)
+			(at 144.272 93.98 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2132,7 +2132,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 146.05 95.25 0)
+			(at 146.05 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2141,7 +2141,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 146.05 95.25 0)
+			(at 146.05 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
